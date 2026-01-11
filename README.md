@@ -54,23 +54,21 @@ The project follows a modular structure to ensure reproducibility and clean code
 
 ## 🛠️ Methodology & Tech Stack
 
-The solution is implemented as a **Mixed-Integer Linear Programming (MILP)** model solved via Python.
+The solution is implemented as a **Multi-Objective Mixed-Integer Linear Programming (MILP)** model solved via Python.
 
-* **Modeling Language:** [Pyomo](http://www.pyomo.org/) (Python Optimization Modeling Objects).
+* **Modeling Framework:** [Pyomo](http://www.pyomo.org/) (Python Optimization Modeling Objects).
 * **Optimization Approach:** **Goal Programming** (Weighted & Lexicographic) to handle trade-offs between:
-* *Utility:* Prioritizing critical areas like ICU and Operating Theaters.
-* *Equity:* Ensuring no department is completely cut off for extended periods.
-
-
+  * *Utility:* Prioritizing critical areas like ICU and Operating Theaters.
+  * *Equity:* Ensuring no department is completely cut off for extended periods.
 * **Visualization:** Matplotlib is used to generate temporal charts of fuel tanks and power distribution.
 
 ## 📊 Key Findings
 
-As detailed in the **[Project Report](https://www.google.com/search?q=docs/Project_Report.pdf)**:
+As detailed in the Project Final Report:
 
 * **Dynamic Protocols:** The optimal strategy shifts from prioritizing *Utility* (immediate survival) to *Equity* (long-term sustainability) as the blackout duration increases.
 * **Investment Efficiency:** Medium-tier generators offer the best ROI for resilience, providing a "sweet spot" between fuel autonomy and power output.
-* **Load Shedding:** Strategic disconnection of non-critical nodes (e.g., Administration) significantly extends the operational lifespan of life-saving units.
+* **Load Shedding:** Strategic disconnection of non-critical nodes significantly extends the operational lifespan of life-saving units.
 
 ## 🚀 Installation & Usage
 
@@ -82,7 +80,7 @@ To run the optimization model, you need Python and a Linear Programming solver i
 
 ```bash
 # Clone the repository
-git clone [https://github.com/andresgilvicente/Hospital-Emergency-Energy-Optimization.git](https://github.com/andresgilvicente/Hospital-Emergency-Energy-Optimization.git)
+git clone https://github.com/andresgilvicente/hospital-emergency-energy-optimization.git
 
 # Create Virtual Environment (Recommended)
 python -m venv venv
@@ -117,5 +115,5 @@ jupyter notebook src/optimization_model.ipynb
 * **Jorge González Pérez**
 * **Andrés Gil Vicente**
 
-*Date: December 26, 2025*
+*Completion date: December 26, 2025*
 
