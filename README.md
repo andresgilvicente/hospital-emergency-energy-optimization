@@ -4,18 +4,18 @@
   <h1>🏥 Hospital Emergency Energy Optimization</h1>
   <p><strong>Advanced Multi-Objective Optimization framework for Critical Healthcare Infrastructure Resilience</strong></p>
 
-  <p>
+<p>
     <a href="https://www.python.org/">
       <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
     </a>
     <a href="http://www.pyomo.org/">
-      <img src="https://img.shields.io/badge/Pyomo-Optimization-2C3E50?style=for-the-badge&logo=python&logoColor=white" alt="Pyomo">
+      <img src="https://img.shields.io/badge/Pyomo-Optimization-2EA44F?style=for-the-badge&logo=python&logoColor=white" alt="Pyomo">
     </a>
     <a href="https://matplotlib.org/">
-      <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib">
+      <img src="https://img.shields.io/badge/Matplotlib-Visualization-F37626?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib">
     </a>
     <a href="#">
-      <img src="https://img.shields.io/badge/Operations_Research-MILP-black?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Operations Research">
+      <img src="https://img.shields.io/badge/Operations_Research-MILP-8A2BE2?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Operations Research">
     </a>
   </p>
 </div>
