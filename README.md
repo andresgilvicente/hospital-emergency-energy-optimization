@@ -3,6 +3,7 @@
 
   <h1>🏥 Hospital Emergency Energy Optimization</h1>
   <p><strong>Advanced Multi-Objective Optimization framework for Critical Healthcare Infrastructure Resilience</strong></p>
+  <p><strong>Development period:</strong> September–December 2026</p>
 
 <p>
     <a href="https://www.python.org/">
@@ -114,6 +115,3 @@ jupyter notebook src/optimization_model.ipynb
 * **Liam Esgueva González**
 * **Jorge González Pérez**
 * **Andrés Gil Vicente**
-
-*Completion date: December 26, 2025*
-
